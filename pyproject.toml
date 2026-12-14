@@ -1,0 +1,22 @@
+[project]
+name = "metered-mcp"
+version = "0.1.0"
+description = "An MCP server with OAuth-style bearer auth, per-user usage metering and quotas, plus a hand-written Claude agent loop that bills every token."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "anthropic>=2.20,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+metered-mcp = "metered_mcp.server:main"
+metered-agent = "metered_mcp.agent:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["metered_mcp"]

@@ -1,0 +1,12 @@
+[
+  {"prompt": "Which Claude models can I use and what do they cost?", "expect_tool": "list_models"},
+  {"prompt": "What's the price per million output tokens for Haiku 5.5?", "expect_tool": "list_models"},
+  {"prompt": "How much would one Opus 5.5 request with 20k input and 3k output tokens cost?", "expect_tool": "estimate_cost"},
+  {"prompt": "Estimate the cost of sending 1M input tokens to claude-sonnet-5-5 with 50k tokens back.", "expect_tool": "estimate_cost"},
+  {"prompt": "I'll call Haiku 5.5 10,000 times with 800 input and 200 output tokens each. Total cost?", "expect_tool": "estimate_cost"},
+  {"prompt": "How much have I spent so far?", "expect_tool": "get_usage"},
+  {"prompt": "How much of my quota is left?", "expect_tool": "get_usage"},
+  {"prompt": "Show me a breakdown of my usage by tool and model.", "expect_tool": "get_usage"},
+  {"prompt": "Have I gone over my spending limit?", "expect_tool": "get_usage"},
+  {"prompt": "Is Sonnet 5.5 cheaper than Opus 5.5 for input tokens?", "expect_tool": "list_models"}
+]
